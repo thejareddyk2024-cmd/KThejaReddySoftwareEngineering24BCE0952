@@ -36,6 +36,7 @@ KThejaReddySoftwareEngineering24BCE0952/
 ## Links
 
 - Repository: https://github.com/thejareddyk2024-cmd/KThejaReddySoftwareEngineering24BCE0952
+- Team board (GitHub Projects): https://github.com/users/thejareddyk2024-cmd/projects/3
 - Experiment 1 report: [docs/exp1-process-model.md](docs/exp1-process-model.md)
 
 ## Experiment tags
